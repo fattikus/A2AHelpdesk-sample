@@ -31,6 +31,8 @@ Requires **.NET 10** and [Ollama](https://ollama.com).
 ## Run it
 
 ```bash
+git clone https://github.com/fattikus/A2AHelpdesk-sample.git
+cd A2AHelpdesk-sample
 ollama pull qwen3:8b
 
 # Terminal 1
